@@ -1,0 +1,7 @@
+# Generated report - rebuilt by GitHub Actions
+allure-report/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo

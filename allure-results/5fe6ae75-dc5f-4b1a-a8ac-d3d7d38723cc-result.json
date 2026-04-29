@@ -1,0 +1,113 @@
+{
+  "uuid": "5fe6ae75-dc5f-4b1a-a8ac-d3d7d38723cc",
+  "historyId": "c0400ee6-bc6e-583e-a1b5-67e698524de0",
+  "name": "Test",
+  "fullName": "Test",
+  "status": "passed",
+  "start": 1777451048176,
+  "stop": 1777451654773,
+  "description": "**JMeter Performance Summary**\n\n- URL: `null`\n- Thread Group: `Thread Group 1`\n- Total Samples: 600\n- Passed: 599 | Failed: 1\n- Error Rate: 0.17%\n- Throughput: 0.99 req/s\n- Total Data Received: 16894.2 KB",
+  "labels": [
+    {
+      "name": "suite",
+      "value": "JMeter Performance Test"
+    },
+    {
+      "name": "subSuite",
+      "value": "Thread Group 1"
+    },
+    {
+      "name": "tag",
+      "value": "performance"
+    },
+    {
+      "name": "tag",
+      "value": "jmeter"
+    },
+    {
+      "name": "framework",
+      "value": "JMeter"
+    },
+    {
+      "name": "language",
+      "value": "Java"
+    }
+  ],
+  "parameters": [
+    {
+      "name": "Total Samples",
+      "value": "600"
+    },
+    {
+      "name": "Passed",
+      "value": "599"
+    },
+    {
+      "name": "Failed",
+      "value": "1"
+    },
+    {
+      "name": "Error Rate",
+      "value": "0.17%"
+    },
+    {
+      "name": "Throughput (req/s)",
+      "value": "0.99"
+    },
+    {
+      "name": "Avg Response (ms)",
+      "value": "7295"
+    },
+    {
+      "name": "Median Response (ms)",
+      "value": "6723"
+    },
+    {
+      "name": "90th Pct (ms)",
+      "value": "9536"
+    },
+    {
+      "name": "95th Pct (ms)",
+      "value": "10264"
+    },
+    {
+      "name": "99th Pct (ms)",
+      "value": "12605"
+    },
+    {
+      "name": "Min Response (ms)",
+      "value": "5818"
+    },
+    {
+      "name": "Max Response (ms)",
+      "value": "15364"
+    },
+    {
+      "name": "Avg Latency (ms)",
+      "value": "3818"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Sample execution (600 requests)",
+      "status": "passed",
+      "start": 1777451048176,
+      "stop": 1777451654773,
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "statusDetails": {}
+    }
+  ],
+  "attachments": [],
+  "links": [
+    {
+      "url": "null",
+      "name": "Target URL",
+      "type": "link"
+    }
+  ],
+  "statusDetails": {
+    "message": "Error rate: 0.17% (1/600 requests failed)"
+  }
+}

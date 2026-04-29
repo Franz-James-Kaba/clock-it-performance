@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Server Errors (5xx)",
+    "matchedStatuses": [
+      "broken"
+    ]
+  },
+  {
+    "name": "Client Errors (4xx)",
+    "matchedStatuses": [
+      "failed"
+    ]
+  },
+  {
+    "name": "Passed",
+    "matchedStatuses": [
+      "passed"
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "uuid": "86c403cc-7049-4eac-a4ab-1a2c30d13dc2",
+  "historyId": "6c992886-8f04-5d40-96e6-373fcefa06ad",
+  "name": "[FAIL] https://arms-microapi.amalitech-dev.net/ \u2014 HTTP 502",
+  "fullName": "https://arms-microapi.amalitech-dev.net/",
+  "status": "broken",
+  "start": 1777451103658,
+  "stop": 1777451103825,
+  "description": "Failed request #1 in label: **https://arms-microapi.amalitech-dev.net/**\n\nURL: `https://arms-microapi.amalitech-dev.net/`\nThread: `Thread Group 1-51`",
+  "labels": [
+    {
+      "name": "suite",
+      "value": "JMeter Performance Test"
+    },
+    {
+      "name": "subSuite",
+      "value": "https://arms-microapi.amalitech-dev.net/ \u2014 Failures"
+    },
+    {
+      "name": "tag",
+      "value": "failure"
+    },
+    {
+      "name": "tag",
+      "value": "jmeter"
+    },
+    {
+      "name": "framework",
+      "value": "JMeter"
+    },
+    {
+      "name": "language",
+      "value": "Java"
+    }
+  ],
+  "parameters": [
+    {
+      "name": "URL",
+      "value": "https://arms-microapi.amalitech-dev.net/"
+    },
+    {
+      "name": "Response Code",
+      "value": "502"
+    },
+    {
+      "name": "Response Message",
+      "value": "Bad Gateway"
+    },
+    {
+      "name": "Elapsed (ms)",
+      "value": "167"
+    },
+    {
+      "name": "Latency (ms)",
+      "value": "167"
+    },
+    {
+      "name": "Thread",
+      "value": "Thread Group 1-51"
+    }
+  ],
+  "steps": [],
+  "attachments": [],
+  "links": [
+    {
+      "url": "https://arms-microapi.amalitech-dev.net/",
+      "name": "Target URL",
+      "type": "link"
+    }
+  ],
+  "statusDetails": {
+    "message": "HTTP 502: Bad Gateway",
+    "trace": "URL: https://arms-microapi.amalitech-dev.net/\nThread: Thread Group 1-51\nResponse Code: 502\nResponse Message: Bad Gateway"
+  }
+}

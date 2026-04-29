@@ -1,0 +1,113 @@
+{
+  "uuid": "bbaac17f-ba70-47dd-8474-293c228167c1",
+  "historyId": "bb00b7d9-9800-5d10-987a-cff8d8071ba0",
+  "name": "https://arms-microapi.amalitech-dev.net/",
+  "fullName": "https://arms-microapi.amalitech-dev.net/",
+  "status": "passed",
+  "start": 1777451048300,
+  "stop": 1777451654783,
+  "description": "**JMeter Performance Summary**\n\n- URL: `https://arms-microapi.amalitech-dev.net/`\n- Thread Group: `Thread Group 1`\n- Total Samples: 19200\n- Passed: 19199 | Failed: 1\n- Error Rate: 0.01%\n- Throughput: 31.66 req/s\n- Total Data Received: 16894.2 KB",
+  "labels": [
+    {
+      "name": "suite",
+      "value": "JMeter Performance Test"
+    },
+    {
+      "name": "subSuite",
+      "value": "Thread Group 1"
+    },
+    {
+      "name": "tag",
+      "value": "performance"
+    },
+    {
+      "name": "tag",
+      "value": "jmeter"
+    },
+    {
+      "name": "framework",
+      "value": "JMeter"
+    },
+    {
+      "name": "language",
+      "value": "Java"
+    }
+  ],
+  "parameters": [
+    {
+      "name": "Total Samples",
+      "value": "19200"
+    },
+    {
+      "name": "Passed",
+      "value": "19199"
+    },
+    {
+      "name": "Failed",
+      "value": "1"
+    },
+    {
+      "name": "Error Rate",
+      "value": "0.01%"
+    },
+    {
+      "name": "Throughput (req/s)",
+      "value": "31.66"
+    },
+    {
+      "name": "Avg Response (ms)",
+      "value": "228"
+    },
+    {
+      "name": "Median Response (ms)",
+      "value": "183"
+    },
+    {
+      "name": "90th Pct (ms)",
+      "value": "332"
+    },
+    {
+      "name": "95th Pct (ms)",
+      "value": "550"
+    },
+    {
+      "name": "99th Pct (ms)",
+      "value": "856"
+    },
+    {
+      "name": "Min Response (ms)",
+      "value": "136"
+    },
+    {
+      "name": "Max Response (ms)",
+      "value": "3169"
+    },
+    {
+      "name": "Avg Latency (ms)",
+      "value": "119"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Sample execution (19200 requests)",
+      "status": "passed",
+      "start": 1777451048300,
+      "stop": 1777451654783,
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "statusDetails": {}
+    }
+  ],
+  "attachments": [],
+  "links": [
+    {
+      "url": "https://arms-microapi.amalitech-dev.net/",
+      "name": "Target URL",
+      "type": "link"
+    }
+  ],
+  "statusDetails": {
+    "message": "Error rate: 0.01% (1/19200 requests failed)"
+  }
+}

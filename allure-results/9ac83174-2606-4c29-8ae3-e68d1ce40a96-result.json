@@ -1,0 +1,75 @@
+{
+  "uuid": "9ac83174-2606-4c29-8ae3-e68d1ce40a96",
+  "historyId": "51913126-80ac-5b8e-8aba-272f71ec3211",
+  "name": "[FAIL] Test \u2014 HTTP ",
+  "fullName": "Test",
+  "status": "failed",
+  "start": 1777451098152,
+  "stop": 1777451105206,
+  "description": "Failed request #1 in label: **Test**\n\nURL: `null`\nThread: `Thread Group 1-51`",
+  "labels": [
+    {
+      "name": "suite",
+      "value": "JMeter Performance Test"
+    },
+    {
+      "name": "subSuite",
+      "value": "Test \u2014 Failures"
+    },
+    {
+      "name": "tag",
+      "value": "failure"
+    },
+    {
+      "name": "tag",
+      "value": "jmeter"
+    },
+    {
+      "name": "framework",
+      "value": "JMeter"
+    },
+    {
+      "name": "language",
+      "value": "Java"
+    }
+  ],
+  "parameters": [
+    {
+      "name": "URL",
+      "value": "null"
+    },
+    {
+      "name": "Response Code",
+      "value": ""
+    },
+    {
+      "name": "Response Message",
+      "value": "Number of samples in transaction : 32, number of failing samples : 1"
+    },
+    {
+      "name": "Elapsed (ms)",
+      "value": "7054"
+    },
+    {
+      "name": "Latency (ms)",
+      "value": "3898"
+    },
+    {
+      "name": "Thread",
+      "value": "Thread Group 1-51"
+    }
+  ],
+  "steps": [],
+  "attachments": [],
+  "links": [
+    {
+      "url": "null",
+      "name": "Target URL",
+      "type": "link"
+    }
+  ],
+  "statusDetails": {
+    "message": "HTTP : Number of samples in transaction : 32, number of failing samples : 1",
+    "trace": "URL: null\nThread: Thread Group 1-51\nResponse Code: \nResponse Message: Number of samples in transaction : 32, number of failing samples : 1"
+  }
+}
